@@ -1,0 +1,5 @@
+# Required packages for the data pipeline
+requests
+beautifulsoup4
+psycopg2
+# Add other packages as needed
